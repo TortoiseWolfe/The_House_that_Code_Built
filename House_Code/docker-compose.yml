@@ -1,5 +1,7 @@
 services:
   web:
+    # A ceiling, not yet measured: a container with none can take the whole machine.
+    mem_limit: 2g
     build: .
     ports:
       - "5000:5000"
